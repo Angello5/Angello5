@@ -92,9 +92,9 @@ I am open to opportunities as an **intern, trainee or junior developer**, especi
 
 <div align="center">
 
-![Angello's GitHub stats](https://github-readme-stats.vercel.app/api?username=Angello5&show_icons=true&theme=github_dark&hide_border=true)
+![Angello's GitHub stats](https://github-readme-stats.vercel.app/api?username=Angello5&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&include_all_commits=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Angello5&layout=compact&theme=github_dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Angello5&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
 
 </div>
 
